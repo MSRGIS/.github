@@ -10,7 +10,5 @@ MSRGIS is focused on **making GIS usable** for teams, professionals and the hobb
 
 ## Security, support & contact
 
-- **Security reports & responsible disclosure:** `security@msrgis.com`  
 - **General inquiries & partnerships:** `office@msrgis.com`
-- 
----
+- **Security reports & responsible disclosure:** `security@msrgis.com`
